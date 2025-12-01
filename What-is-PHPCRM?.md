@@ -2,10 +2,10 @@
 
 **PHPCRM is a powerful web-based Customer Relationship Management (CRM) software designed to streamline business operations, improve customer relationships, and boost team productivity.**  
 Built for scalability and flexibility, PHPCRM offers industry-specific CRM solutions and customizable modules tailored to meet the unique needs of various sectors.
-
+🌍 **Official Website:** https://www.phpcrm.com
 ---
 
-## 🌍 Industries Powered by PHPCRM
+## 📌 Industries Powered by PHPCRM
 
 PHPCRM adapts smoothly to any business workflow and supports a wide range of industries:
 
